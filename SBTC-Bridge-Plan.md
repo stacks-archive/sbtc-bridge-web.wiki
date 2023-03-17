@@ -115,16 +115,27 @@ Work Items:
 * Allows the bridge to operate a custodial server side wallet. The bridge-api would watch bitcoind for un/wrap transactions and broadcast mint/burn txs automatically. Provides a way to simulate the actions of sbtc coordinator in order to support development of downstream tools - e.g. views of a users transaction history, sorting and filtering of transactions etc.
 * **Estimate 5 days**
 
-## Phase V: Proposal for Integration of Stacks Signer Dashboard
+**Time Estimate: 15 days**
+
+**Expected Delivery: 4/07**
+
+## Phase VI: Proposal for Integration of Stacks Signer Dashboard
 
 Note: Under external bounty process - see Foundation & SBTC Bounties.
 
 Features:
 
-* **Estimate 15 days**
+Estimate:
 
+## Phase VII: Proposal for Integration of Stacks Signer Management Tool
 
-## Phase ?: Trezor / Ledger Integration
+Note: Under external bounty process - see Foundation & SBTC Bounties.
+
+Features:
+
+Estimate:
+
+## Phase VIII: Trezor / Ledger Integration
 
 ### Trezor
 
