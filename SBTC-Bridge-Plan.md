@@ -92,7 +92,7 @@ Time: 5 days
 
 **Delivery: 3/17**
 
-## Phase V: 
+## Phase V: Hiro Wallet Integration / Change Address / SBTC Simulator
 
 Work Items:
 
