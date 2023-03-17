@@ -149,11 +149,17 @@ Estimate:
    - Trezor with SegWit (P2SH) and Native SegWit (bech32)
 4. Unit and e2e tests including creation of test data and stubs.
 
-Time: 20 days
+Time: 15 days
 
 Delivery: 4/28
 
 ### Ledger
+
+Purpose
+
+Integrate with Ledger Live to allow bitcoiners to sign un/wrap transactions with their Nano, Nano S Plus, Stax Ledger wallets.
+
+Features;
 
 1. Views
    - Ledger peg in flow
@@ -162,12 +168,11 @@ Delivery: 4/28
 2. Integrations
    - Ledger Live integration
 3. Transactions
-   - Ledger with SegWit (P2SH) and Native SegWit (bech32)
+   - Redirect flows via Ledger Live
+   - Ledger wallet integration for signing PSBT
 4. Unit and e2e tests including creation of test data and stubs.
 
-
-Time: 15 days
-
+Time: 10 days
 
 Delivery: ?/??
 
