@@ -1,19 +1,21 @@
 
 ## Introduction
 
-SBTC-Bridge is currently under development. There are two repositories;
+SBTC-Bridge, currently under development, resides in two repositories;
 
 - The [Bridge UI](https://github.com/Trust-Machines/sbtc-bridge)
 - The [Bridge API](https://github.com/Trust-Machines/sbtc-bridge-api)
 
-Issues are tracked in Github. The project is being delivered in two stages. 
+The Bridge UI set of tools aimed at SBTC users for creating and keeping track of the relevant transactions. The Bridge API is an open API that digests Stacks and Bitcoin Blockchain SBTC related data and serves it over a stateless rest API. 
+
+The project is being delivered in two stages. 
 
 - Stage 1 - working title [Mini-SBTC](https://docs.google.com/document/d/1R33gZupJg0KsY-vRZYbVFwTHRmq2BCIvyPIVeY0JyGM/edit#heading=h.yr46qe7lks70)
 - Stage 2 - the Nakamoto release as embodied in [SIP-021](https://github.com/stacksgov/sips/pull/113)
 
 Within Stage 1 the bridge project is being delivered by the following phases.
 
-## Phase I: Pegging In/Out
+## ~~Phase I: Pegging In/Out~~
 
 Bootstrap the project and provide basic screens for user to build Bitcoin wrap/unwrap request transactions according to the spec [SIP-021](https://github.com/stacksgov/sips/pull/113)
 
@@ -35,7 +37,7 @@ Time: 10 days
 
 **Delivered on 3rd Feb**
 
-### Phase II: Transaction History
+### ~~Phase II: Transaction History~~
 
 1. Views
    - display transactions
@@ -51,16 +53,13 @@ Time: 9 days
 
 **Delivery by 24th Feb**
 
-### Phase III: SBTC Data Indexer Rest API
+### ~~Phase III: SBTC Data Indexer Rest API~~
 
 This component is a stateless, open API whose primary purpose is to make the sbtc-bridge application fast. It will achieve this by pre-reading and aggregating SBTC related blockchain and smart contract state into a Mongo database.
 
-
 Secondary purpose to provide additional metrics and business intelligence for SBTC.
 
-
 This component can be readily extended via Websocket API.
-
 
 1. API application deployed via docker, provides;
    - access to bitcoin rpc and stacks node rpc
@@ -69,25 +68,41 @@ This component can be readily extended via Websocket API.
 2. Mongodb deployed via docker
 3. Deployment on GCP k8 Cluster
 4. Features
-Read and index sbtc peg in txids
-Read and index sbtc peg out txids
-Rest API calls to return these txids
+- Read and index sbtc peg in txids
+- Read and index sbtc peg out txids
+- Rest API calls to return these txids
 
-
-Precise feature list is forthcoming. The estimate here is for a working prototype deployed on testnet implementing the minimal feature set above.
-
+The estimate here is for a working prototype deployed on testnet implementing the minimal feature set above.
 
 Time: 20-23 days
 
+**Delivery: 3/31**
 
-Delivery: 3/31
+## ~~Phase IV: OP_DROP Tx Format~~
 
+[OP_DROP is a format](https://docs.google.com/document/d/1EnYEk6gA2w6VfRpT8CcK8mghZRMUEjn2OhHwzdK_9x0/edit) that may help to broaden the  user base for SBTC.
 
-## Phase IV: Trezor / Ledger Integration
+## Phase V:
 
+Issues:
+
+- Hiro [PSBT Integrations](https://github.com/Trust-Machines/sbtc-bridge/issues/54)
+* UI/UX for decision to use Hiro Wallet as un/wrap request wallet
+* Adjust UI flows
+* Wallet integration
+* **Estimate 6 days**
+- Allow [User to Specify Change Address](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
+* Adds link / modal to the un/wrap views to collect a change address.
+* Adjust data structures and transaction outputs to include the change address
+* **Estimate 2.5 days**
+- Continuous Integration Workflows [Dockerfile](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
+* Adds link / modal to the un/wrap views to collect a change address.
+* Adjust data structures and transaction outputs to include the change address
+* **Estimate 2.5 days**
+
+## Phase ?: Trezor / Ledger Integration
 
 ### Trezor
-
 
 1. Views
    - Trezor peg in flow
@@ -102,12 +117,9 @@ Delivery: 3/31
 
 Time: 20 days
 
-
 Delivery: 4/28
 
-
 ### Ledger
-
 
 1. Views
    - Ledger peg in flow
@@ -123,6 +135,6 @@ Delivery: 4/28
 Time: 15 days
 
 
-Delivery: 5/19
+Delivery: ?/??
 
 
