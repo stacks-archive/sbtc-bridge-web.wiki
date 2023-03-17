@@ -6,7 +6,9 @@ SBTC-Bridge, currently under development, resides in two repositories;
 - The [Bridge UI](https://github.com/Trust-Machines/sbtc-bridge)
 - The [Bridge API](https://github.com/Trust-Machines/sbtc-bridge-api)
 
-The Bridge UI set of tools aimed at SBTC users for creating and keeping track of the relevant transactions. The Bridge API is an open API that digests Stacks and Bitcoin Blockchain SBTC related data and serves it over a stateless rest API. 
+The Bridge UI set of tools aimed at SBTC users for creating and keeping track of the relevant transactions. The Bridge API is an open API that digests Stacks and Bitcoin Blockchain SBTC related data and serves it over a stateless rest API.
+
+The goal is to deliver a prototype / first draft of the solution. Emphasis is on speed of delivery of tools in support of the SBTC Core Engineering team. This is reflected in time estimates. The project will be delivered in a form suitable for further development into a fully operational product. 
 
 The project is being delivered in two stages. 
 
@@ -74,17 +76,23 @@ This component can be readily extended via Websocket API.
 
 The estimate here is for a working prototype deployed on testnet implementing the minimal feature set above.
 
-Time: 20-23 days
+Time: 12 days
 
-**Delivery: 3/31**
+**Delivery: 17/31**
 
 ## ~~Phase IV: OP_DROP Tx Format~~
 
 [OP_DROP is a format](https://docs.google.com/document/d/1EnYEk6gA2w6VfRpT8CcK8mghZRMUEjn2OhHwzdK_9x0/edit) that may help to broaden the  user base for SBTC.
 
-## Phase V:
+1. OP_DROP Wrap
+2. OP_DROP Unwrap
+3. Decode OP_DROP transactions to retrieve stacks signer.
 
-## Phase VI:
+Time: 5 days
+
+**Delivery: 3/17**
+
+## Phase V: 
 
 Work Items:
 
@@ -92,7 +100,7 @@ Work Items:
 * UI/UX for decision to use Hiro Wallet as un/wrap request wallet
 * Adjust UI flows
 * Wallet integration
-* **Estimate 6 days**
+* **Estimate 4 days**
 2. Allow [User to Specify Change Address](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
 * Adds link / modal to the un/wrap views to collect a change address.
 * Adjust data structures and transaction outputs to include the change address
@@ -103,6 +111,18 @@ Work Items:
   - Cloudflare
   - CI triggered from Github on merge
 * **Estimate 2.5 days**
+4. [SBTC Simulator](https://github.com/Trust-Machines/sbtc-bridge/issues/39)
+* Allows the bridge to operate a custodial server side wallet. The bridge-api would watch bitcoind for un/wrap transactions and broadcast mint/burn txs automatically. Provides a way to simulate the actions of sbtc coordinator in order to support development of downstream tools - e.g. views of a users transaction history, sorting and filtering of transactions etc.
+* **Estimate 5 days**
+
+## Phase V: Proposal for Integration of Stacks Signer Dashboard
+
+Note: Under external bounty process - see Foundation & SBTC Bounties.
+
+Features:
+
+* **Estimate 15 days**
+
 
 ## Phase ?: Trezor / Ledger Integration
 
@@ -117,7 +137,6 @@ Work Items:
 3. Transactions
    - Trezor with SegWit (P2SH) and Native SegWit (bech32)
 4. Unit and e2e tests including creation of test data and stubs.
-
 
 Time: 20 days
 
@@ -140,5 +159,19 @@ Time: 15 days
 
 
 Delivery: ?/??
+
+## Phase ?: Independent of 3rd Party APIs
+
+A goal for the Bridge is to be independent of 3rd party APIs as this enable the application to function without constraints e.g. 3rd party rate limiting and to be able to verify all blockchain state independently.
+
+The main challenge is to be able to reliably read UTXO data for arbitrary wallets. A small investigation is needed to be able to decide the best way to do this out of hosting either;
+
+1. Electrumx
+2. Bitcoin Sync
+
+for indexing bitcoin transaction.
+
+Estimated time to investigate and deliver: 15 days
+
 
 
