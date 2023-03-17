@@ -1,4 +1,4 @@
-# SBTC-Bridge Wik
+# SBTC-Bridge Wiki
 
 ## Introduction
 
