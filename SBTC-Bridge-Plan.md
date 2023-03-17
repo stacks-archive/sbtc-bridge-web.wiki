@@ -84,7 +84,9 @@ Time: 20-23 days
 
 ## Phase V:
 
-Issues:
+## Phase VI:
+
+Work Items:
 
 1. Hiro [PSBT Integrations](https://github.com/Trust-Machines/sbtc-bridge/issues/54)
 * UI/UX for decision to use Hiro Wallet as un/wrap request wallet
@@ -96,8 +98,10 @@ Issues:
 * Adjust data structures and transaction outputs to include the change address
 * **Estimate 2.5 days**
 3. Continuous Integration Workflows [Dockerfile](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
-* Adds link / modal to the un/wrap views to collect a change address.
-* Adjust data structures and transaction outputs to include the change address
+* UI/API working in correct infrasturture
+  - Kubernetes
+  - Cloudflare
+  - CI triggered from Github on merge
 * **Estimate 2.5 days**
 
 ## Phase ?: Trezor / Ledger Integration
