@@ -86,16 +86,16 @@ Time: 20-23 days
 
 Issues:
 
-- Hiro [PSBT Integrations](https://github.com/Trust-Machines/sbtc-bridge/issues/54)
+1. Hiro [PSBT Integrations](https://github.com/Trust-Machines/sbtc-bridge/issues/54)
 * UI/UX for decision to use Hiro Wallet as un/wrap request wallet
 * Adjust UI flows
 * Wallet integration
 * **Estimate 6 days**
-- Allow [User to Specify Change Address](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
+2. Allow [User to Specify Change Address](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
 * Adds link / modal to the un/wrap views to collect a change address.
 * Adjust data structures and transaction outputs to include the change address
 * **Estimate 2.5 days**
-- Continuous Integration Workflows [Dockerfile](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
+3. Continuous Integration Workflows [Dockerfile](https://github.com/Trust-Machines/sbtc-bridge/issues/53)
 * Adds link / modal to the un/wrap views to collect a change address.
 * Adjust data structures and transaction outputs to include the change address
 * **Estimate 2.5 days**
