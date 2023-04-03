@@ -1,18 +1,18 @@
 
 ## Introduction
 
-SBTC-Bridge, currently under development, resides in two repositories;
+sBTC-Bridge, currently under development, resides in two repositories;
 
-- The [Bridge UI](https://github.com/Trust-Machines/sbtc-bridge)
+- The [Bridge Web UI](https://github.com/Trust-Machines/sbtc-bridge-web)
 - The [Bridge API](https://github.com/Trust-Machines/sbtc-bridge-api)
 
-The Bridge UI set of tools aimed at SBTC users for creating and keeping track of the relevant transactions. The Bridge API is an open API that digests Stacks and Bitcoin Blockchain SBTC related data and serves it over a stateless rest API.
+The Bridge UI set of tools aimed at sBTC users for creating and keeping track of the relevant transactions. The Bridge API is an open API that digests Stacks and Bitcoin Blockchain sBTC related data and serves it over a stateless rest API.
 
-The goal is to deliver a prototype / first draft of the solution. Emphasis is on speed of delivery of tools in support of the SBTC Core Engineering team. This is reflected in time estimates. The project will be delivered in a form suitable for further development into a fully operational product. 
+The goal is to deliver a prototype / first draft of the solution. Emphasis is on speed of delivery of tools in support of the sBTC Core Engineering team. This is reflected in time estimates. The project will be delivered in a form suitable for further development into a fully operational product. 
 
 The project is being delivered in two stages. 
 
-- Stage 1 - working title [Mini-SBTC](https://docs.google.com/document/d/1R33gZupJg0KsY-vRZYbVFwTHRmq2BCIvyPIVeY0JyGM/edit#heading=h.yr46qe7lks70)
+- Stage 1 - working title [Mini-sBTC](https://docs.google.com/document/d/1R33gZupJg0KsY-vRZYbVFwTHRmq2BCIvyPIVeY0JyGM/edit#heading=h.yr46qe7lks70)
 - Stage 2 - the Nakamoto release as embodied in [SIP-021](https://github.com/stacksgov/sips/pull/113)
 
 Within Stage 1 the bridge project is being delivered by the following phases.
