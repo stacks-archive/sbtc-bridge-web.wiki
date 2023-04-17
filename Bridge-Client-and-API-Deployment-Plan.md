@@ -6,16 +6,14 @@ We currently use Linode (Akamai) for the staging build/deployment process and Go
 
 This supported the initial prototyping and bootstrapping phase of the Bridge project but maintaining this going forward will dilute the skillsets and focus required to set up a robust CI for the Bridge project.
 
-These CI has to support the following requirements;
+The CI supports the following;
 
 * Geographical load balancing of client and api applications
 * Support for multiple networks (testnet, mainnet)
-* Support for full multiple blockchain nodes
+* Support for full multiple blockchain nodes (stacks, bitcoin)
 * Redundancy in the data layer
 * Scalability of the API and DB layers
 * Backup / restore data features
-
-and doing so across two providers will become a complex project in itself to manage.
 
 ## Proposal
 
