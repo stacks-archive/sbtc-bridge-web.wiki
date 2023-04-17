@@ -34,12 +34,6 @@ The migration will provide the context for the following;
 4. Production client has stable ssl URL e.g. https://sbtc.world
 5. Staging and production clients are hosted on Cloudflare
 
-Bridge Web
-* Static files
-* Can use any service
-* Uses GCP Buckets for Production
-* Uses CloudFlare for Developer branches
-* Load Balancer -> reads Bucket
 
 ### API CI
 
@@ -50,22 +44,6 @@ Bridge Web
 
 Bridge API
 Have one each of these “deployments” for mainnet and testnet
-
-Deployment API
-* Dockerfile.api
-* Cloud Run or K8s
-* CHANGES(mijoco)
-* Fork Dockerfile into Dockerfile.api
-* Read chain from env variable
-* Disable time here
-
-Deployment Functions
-* Dockerfile.lambda
-* Google Lambda or K8s
-* CHANGES(mijoco)
-* Fork Dockerfile into Dockerfile.timer
-* Read chain from env variable
-* Disable the http request handler
 
 Mongodb
 Atlas
@@ -78,8 +56,30 @@ The initial migration of staging from Linode to GCP will be 20 - 30 hours.
 
 The work has been costed within the scope of CB872 - see https://github.com/stacksgov/Stacks-Grant-Launchpad/issues/872
 
+## Appendix
 
+**Bridge Web**
+* Static files
+* Can use any service
+* Uses GCP Buckets for Production
+* Uses CloudFlare for Developer branches
+* Load Balancer -> reads Bucket
 
+**Deployment API**
+* Dockerfile.api
+* Cloud Run or K8s
+* CHANGES(mijoco)
+* Fork Dockerfile into Dockerfile.api
+* Read chain from env variable
+* Disable time here
+
+**Deployment Functions**
+* Dockerfile.lambda
+* Google Lambda or K8s
+* CHANGES(mijoco)
+* Fork Dockerfile into Dockerfile.timer
+* Read chain from env variable
+* Disable the http request handler
 
 
 
