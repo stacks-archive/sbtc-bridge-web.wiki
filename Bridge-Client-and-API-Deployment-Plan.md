@@ -34,12 +34,43 @@ The migration will provide the context for the following;
 4. Production client has stable ssl URL e.g. https://sbtc.world
 5. Staging and production clients are hosted on Cloudflare
 
+Bridge Web
+* Static files
+* Can use any service
+* Uses GCP Buckets for Production
+* Uses CloudFlare for Developer branches
+* Load Balancer -> reads Bucket
+
 ### API CI
 
 1. The API node express app runs in GCP Kubernetes cluster
 2. The cluster provides scalability, redundancy and availability of the api as needed via configuration.
 3. Scalability, redundancy and availability of the db are provided using [Mongo Atlas](https://cloud.mongodb.com/) service provider.
 4. GCP supports integration with [Atlas](https://console.cloud.google.com/marketplace/product/mongodb/mdb-atlas-self-service?referrer=search&project=zippy-parity-383915)
+
+Bridge API
+Have one each of these “deployments” for mainnet and testnet
+
+Deployment API
+* Dockerfile.api
+* Cloud Run or K8s
+* CHANGES(mijoco)
+* Fork Dockerfile into Dockerfile.api
+* Read chain from env variable
+* Disable time here
+
+Deployment Functions
+* Dockerfile.lambda
+* Google Lambda or K8s
+* CHANGES(mijoco)
+* Fork Dockerfile into Dockerfile.timer
+* Read chain from env variable
+* Disable the http request handler
+
+Mongodb
+Atlas
+K8s
+Need to check pricing assuming average 1 RPS over a month: $XXX
 
 ## Costs
 
