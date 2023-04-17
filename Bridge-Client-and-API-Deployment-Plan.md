@@ -50,13 +50,7 @@ Atlas
 K8s
 Need to check pricing assuming average 1 RPS over a month: $XXX
 
-## Costs
-
-The initial migration of staging from Linode to GCP will be 20 - 30 hours. 
-
-The work has been costed within the scope of CB872 - see https://github.com/stacksgov/Stacks-Grant-Launchpad/issues/872
-
-## Appendix
+## Solution
 
 **Bridge Web**
 * Static files
@@ -81,6 +75,11 @@ The work has been costed within the scope of CB872 - see https://github.com/stac
 * Read chain from env variable
 * Disable the http request handler
 
+## Costs
+
+The initial migration of staging from Linode to GCP will be 20 - 30 hours. 
+
+The work has been costed within the scope of CB872 - see https://github.com/stacksgov/Stacks-Grant-Launchpad/issues/872
 
 
   
