@@ -24,9 +24,22 @@ Our goal here is to track delivery of developments to the Bridge project covered
 
 Note: the work to bootstrap and deliver sBTC alpha is summarised in Appendix 1 below.
 
-The work is outlined by the following critical , bootstrapping and The project milestones reached before the onset of the
+## Ongoing Progress
 
-Because the bridge project serves the needs of the wider sBTC project, where it provides insights and ability to run experiments on testnet, it is likely the bounties will be delivered in small units via small Pull Requests. We therefore propose to keep track of mappings between Issues, PRs and Bounties.
+The bridge project serves the needs of the wider sBTC project, as it's also a useful test tool for developers working on other parts of the system and so the delivery the bounties will be non-sequential. For this reason we intend to keep track of the work by mapping individual Pull Requests to each Bounty.
+
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+|---------------------------------------------------------------------------------------|------------|--------------|---|---|---|---|---|---|---|
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+| Pull Request                                                                          | Cost (days | Bounty       |   |   |   |   |   |   |   |
+| [Cloud based Mongo DB #21](https://github.com/Trust-Machines/sbtc-bridge-api/pull/21) | 3          | CB-2Q23-03.1 |   |   |   |   |   |   |   |
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+|                                                                                       |            |              |   |   |   |   |   |   |   |
+
 
 # Appendix 1: 
 
