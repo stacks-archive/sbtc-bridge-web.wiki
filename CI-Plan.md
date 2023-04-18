@@ -2,15 +2,12 @@
 
 The sBTC bridge and API applications have been developed so far on two separate stacks for the staging and production environments.
 
-We currently use Linode (Akamai) for the staging build/deployment process and Google Cloud Platform for the production and CI environments. 
-
-This supported the initial prototyping and bootstrapping phase of the Bridge project but maintaining this going forward will dilute the skillsets and focus required to set up a robust CI for the Bridge project.
-
-Solution architecture requirements;
+Using Linode (Akamai) supported the initial prototyping and bootstrapping phase but maintaining this going forward will dilute the skillsets and focus required to set up a robust CI for the Bridge project. This means some devops work will be ongoing to achieve the following goals.
 
 * Geographical load balancing of client and api applications
-* Support for multiple networks (testnet, mainnet)
-* Support for full, multiple blockchain nodes (stacks, bitcoin)
+* Support for multiple networks (testnet, mainnet) within single client application
+* Support for full, multiple blockchain nodes (stacks, bitcoin / testnet, mainnet)
+* Support additional indexers (Electrumx, Bitcoin Sync etc)
 * Redundancy in the data layer
 * Scalability of the API and DB layers
 * Backup / restore data features
@@ -30,14 +27,14 @@ Branches for building the staging and production branches;
 3. Client deploys on PR merge to `main` branch assuming all CI checks pass
 4. Production client has stable ssl URL e.g. https://sbtc.world
 5. Staging and production clients are hosted in GCP
-6. Transient development build (PRs etc) use Cloudflare for running integrity checks
+6. Staging/prod static client bundles stored/load balanced from GCP Storage
+7. Transient development build (PRs etc) use Cloudflare for running integrity checks
 
 ### API CI
 
-1. The API node express app runs in GCP Kubernetes cluster
+1. Use GCP Kubernetes cluster for running the API
 2. The cluster provides scalability, redundancy and availability of the api as needed via configuration.
-3. Scalability, redundancy and availability of the db are provided using [Mongo Atlas](https://cloud.mongodb.com/) service provider.
-4. GCP supports integration with [Atlas](https://console.cloud.google.com/marketplace/product/mongodb/mdb-atlas-self-service?referrer=search&project=zippy-parity-383915)
+3. Use Mongo Cloud for running the database.
 
 ## Notes
 
