@@ -24,6 +24,10 @@ Our goal here is to track delivery of developments to the Bridge project covered
 
 Note: the work to bootstrap and deliver sBTC alpha is summarised in Appendix 1 below.
 
+### Reporting and Transparency
+
+The plan tracks delivery of each Bounty against work items - mainly Pull Requests. Each PR links to an issue in the Repo which describes the work item. This hopefully provides a fully transparent and traceable way to determine the work delivered for each bounty.
+
 ## Ongoing Progress
 
 The bridge project serves the needs of the wider sBTC project, as it's also a useful test tool for developers working on other parts of the system and so the delivery the bounties will be non-sequential. For this reason we intend to keep track of the work by mapping individual Pull Requests to each Bounty.
