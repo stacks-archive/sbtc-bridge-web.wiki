@@ -30,7 +30,7 @@ The plan tracks delivery of each Bounty against work items - mainly Pull Request
 
 ## Ongoing Progress
 
-The bridge project serves the needs of the wider sBTC project, as it's also a useful test tool for developers working on other parts of the system and so the delivery the bounties will be non-sequential. For this reason we intend to keep track of the work by mapping individual Pull Requests to each Bounty.
+The bridge project serves the needs of the wider sBTC project, as it's also a useful test tool for developers working on other parts of the system and so the delivery the bounties is likely to be non-sequential. For this reason I'm planning to maintain a mapping of Pull Requests to each Bounty.
 
 | Work Item                                                                             | Type  | Cost (days | Bounty       |
 |---------------------------------------------------------------------------------------|-------|------------|--------------|
