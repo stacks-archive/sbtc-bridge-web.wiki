@@ -1,21 +1,36 @@
 
 ## Introduction
 
-sBTC-Bridge, currently under development, resides in two repositories;
+The bridge projects supports the main sBTC project, composed of three stages; 
+
+- Stage 1 - [Alpha sBTC](https://docs.google.com/document/d/1R33gZupJg0KsY-vRZYbVFwTHRmq2BCIvyPIVeY0JyGM/edit#heading=h.yr46qe7lks70)
+- Stage 2 - [Mini sBTC](https://docs.google.com/document/d/1R33gZupJg0KsY-vRZYbVFwTHRmq2BCIvyPIVeY0JyGM/edit#heading=h.yr46qe7lks70)
+- Stage 3 - [Nakamoto sBTC - SIP-021](https://github.com/stacksgov/sips/pull/113)
+
+sBTC-Bridge resides in two repositories;
 
 - The [Bridge Web UI](https://github.com/Trust-Machines/sbtc-bridge-web)
 - The [Bridge API](https://github.com/Trust-Machines/sbtc-bridge-api)
 
-The Bridge UI set of tools aimed at sBTC users for creating and keeping track of the relevant transactions. The Bridge API is an open API that digests Stacks and Bitcoin Blockchain sBTC related data and serves it over a stateless rest API.
+The Bridge API is an open API that digests Stacks and Bitcoin Blockchain sBTC related data and serves it over a stateless rest API.
+ 
+## Critical Bounties
 
-The goal is to deliver a prototype / first draft of the solution. Emphasis is on speed of delivery of tools in support of the sBTC Core Engineering team. This is reflected in time estimates. The project will be delivered in a form suitable for further development into a fully operational product. 
+Our goal here is to track delivery of developments to the Bridge project covered by these critical bounties;
 
-The project is being delivered in two stages. 
+* [CB-2Q23-03.1 : sBTC Bridge: API Continuation](https://github.com/stacksgov/Stacks-Grant-Launchpad/issues/872)
+* [CB-2Q23-04.3 : sBTC Stacks-Signer Dashboard: RPC-API and UI](https://github.com/stacksgov/Stacks-Grant-Launchpad/issues/877)
+* [CB-2Q23-03.2 : sBTC Bridge: Integration with Trezor & Ledger](https://github.com/stacksgov/Stacks-Grant-Launchpad/issues/873)
 
-- Stage 1 - working title [Mini-sBTC](https://docs.google.com/document/d/1R33gZupJg0KsY-vRZYbVFwTHRmq2BCIvyPIVeY0JyGM/edit#heading=h.yr46qe7lks70)
-- Stage 2 - the Nakamoto release as embodied in [SIP-021](https://github.com/stacksgov/sips/pull/113)
+Note: the work to bootstrap and deliver sBTC alpha is summarised in Appendix 1 below.
 
-Within Stage 1 the bridge project is being delivered by the following phases.
+The work is outlined by the following critical , bootstrapping and The project milestones reached before the onset of the
+
+Because the bridge project serves the needs of the wider sBTC project, where it provides insights and ability to run experiments on testnet, it is likely the bounties will be delivered in small units via small Pull Requests. We therefore propose to keep track of mappings between Issues, PRs and Bounties.
+
+# Appendix 1: 
+
+Summarises the work delivered to bootstrap the sBTC Bridge Web and API components. 
 
 ## ~~Phase I: Pegging In/Out~~
 
